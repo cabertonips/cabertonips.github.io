@@ -1,0 +1,50 @@
+<!DOCTYPE html>
+<html lang="es">
+	<head>
+		<meta charset="UTF-8">
+		<meta name="viewport" content="width=device-width, initial-scale=1.0">
+		<title>Guardar código en JSON</title>
+		<link rel="stylesheet" href="style.css">
+		<script src="indexcod.js" defer></script>
+		<script src="indexdes.js" defer></script>
+		<script src="indexfab.js" defer></script>
+	</head>
+
+	<body>
+		<h2>Ingresar código</h2>
+
+		<!--
+		El elemento form debe usarse en lugar de div porque tiene significado semántico, 
+		indicando al navegador y a las herramientas de accesibilidad que el contenido es
+		una interfaz para ingresar y enviar datos a un servidor 
+		-->
+		<form id="formcodigo">
+			<input type="text" id="inpcodigo" placeholder="Escriba el código" autocomplete="off" autofocus>
+			<button type="submit">Enviar</button>
+		</form>
+		
+		<form id="formdescripcion">
+			<input type="text" id="inpdescripcion" placeholder="Escriba la descripción" autocomplete="off" autofocus>
+			<button type="submit">Enviar</button>
+		</form>
+
+		<form id="formfabrica">
+			<input type="text" id="inpfabrica" placeholder="Escriba el Nro de Fábrica" autocomplete="off" autofocus>
+			<button type="submit">Enviar</button>
+		</form>
+
+		<p id="descripcion"></p>
+		<p id="ubicacion"></p>
+		<p id="nrofabrica"></p>
+		<p id="stock"></p>
+		
+		<ul id="lista"></ul>
+		
+		<div
+		 	id="contenedor">
+		</div>
+
+		<button id="limpiar" disabled>Limpiar registro</button>
+
+	</body>
+</html>

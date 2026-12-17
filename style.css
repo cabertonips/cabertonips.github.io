@@ -1,0 +1,28 @@
+body { 
+    font-family: Arial, sans-serif; 
+    max-width: 500px; 
+    margin: 40px auto; 
+    padding: 0 16px; 
+}
+
+form { 
+    display: flex; 
+    gap: 8px; 
+}
+
+input { 
+    flex: 1; 
+    padding: 10px; 
+    font-size: 16px; 
+}
+
+button { 
+    padding: 10px 16px; 
+    font-size: 16px; 
+    cursor: pointer; 
+}
+
+li{
+    font-family: arial, sans-serif;
+    font-size: 12px;
+}
