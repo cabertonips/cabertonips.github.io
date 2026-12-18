@@ -18,7 +18,14 @@ async function leerFabricaJson(mifabrica) {
         console.log (typeof data);
 
         // Procesar los datos leídos
-        const mostrar = data.filter(item => item.nrofab.includes(mifabrica));
+        const mostrar = data.filter(item => item.nrofabcor1.includes(mifabrica) || 
+                                            item.nrofabcor2.includes(mifabrica) || 
+                                            item.nrofabcor3.includes(mifabrica) || 
+                                            item.nrofabcor4.includes(mifabrica) || 
+                                            item.nrofablar1.includes(mifabrica) || 
+                                            item.nrofablar2.includes(mifabrica) || 
+                                            item.nrofablar3.includes(mifabrica) || 
+                                            item.nrofablar4.includes(mifabrica));
         if (!mostrar.length){
             descripcion.textContent = "No Existe el Articulo: ";
         }else{
